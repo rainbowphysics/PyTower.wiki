@@ -3,8 +3,9 @@ Welcome to the PyTower wiki! (WIP)
 Pages:
 - Installation Guide & Troubleshooting
 - Getting Started With PyTower
-- Tutorial: Built-in Tools
+- Tutorial: Tile Tool
 - Running tools with `pytower run`
+- Advanced Tutorial: Map Templating 
 - Suitebro 
 - TowerObject 
 - Selections 
@@ -14,3 +15,4 @@ Pages:
   - Tool Script Directives
   - Prototyping Tool Scripts With `tower.run`
   - Recipe: Calling tools from inside your tool
+- Advanced: Using PyTower in an external project
