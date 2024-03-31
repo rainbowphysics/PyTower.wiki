@@ -10,6 +10,7 @@ Pages:
 - Selections 
 - Connections 
 - Tool Scripts 
+  - How to make/edit a tool script
   - Tool Script Directives
   - Prototyping Tool Scripts With `tower.run`
   - Recipe: Calling tools from inside your tool
