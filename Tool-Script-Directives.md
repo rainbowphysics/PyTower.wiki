@@ -1,4 +1,4 @@
-Tool script directives are special attributes read by PyTower when it parses a tool script. They help make tool scripts more presentable, user-friendly, and register metadata.  
+Tool script directives are special attributes read by PyTower when it parses a tool script. They help make tool scripts more presentable, user-friendly, and register metadata. All of them are optional, but recommended for accessibility.
 
 List of directives:
 - `TOOL_NAME`: Registers the name used by PyTower (by default it uses the script's file name)
