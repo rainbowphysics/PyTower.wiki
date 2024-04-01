@@ -31,7 +31,11 @@ For any subcommand, leaving a requirement blank will bring up a help page. For e
  - `-j`/`--json`: Flag to skip Suitebro parser steps
  - `-@`/`--parameters`: Beginning of *tool parameters*
 
-By default, the `--output` filename will be the same as the input filename but with `_output` appended to the end. To make PyTower overwrite a file instead (not recommended), input the same value for `--output` as input. For example: `pytower run center --input CondoData --output CondoData`. 
+To access your CondoData files, you need to first navigate to your Steam program files. From here, the path is typically given by `Steam\userdata[steamid3]\394690\remote\Condos\`. Here you'll find folders that correspond to each condo type, for example `WK_LevelEditor` corresponds to the workshop level editor. Within each folder, there is CondoData (main currently active save) and folders for each snapshot taken, each with its own CondoData used when saving/loading a new snapshot.
+
+One current limitation of Tower Unite is that there's no way to hot-reload a map from disk. Even if you exit the condo and reenter it, the file from the start of the session will load instead. Therefore, whenever you make a change to CondoData, remember that the game must be exited and relaunched. For further discussion of this issue, see 
+
+By default, the `--output` filename will be the same as the input filename but with `_output` appended to the end. If you find this inconvenient, you can make PyTower overwrite a file instead by inputting the same value for `--output` as input. For example: `pytower run center --input CondoData --output CondoData`. Just make sure you back-up your save in a snapshot or outside of Tower Unite before doing this! 
 
 ### Selection Modes
 - `items` (default): Everything except property-only objects (CondoSettingsManager_2, Ultra_Dynamic_Sky_##, CondoWeather_2729, etc.)`
