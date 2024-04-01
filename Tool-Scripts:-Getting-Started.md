@@ -50,7 +50,11 @@ if __name__ == '__main__':
 ```
 
 ## Where do I start?
-Making a tool script is as simple as taking copying a built-in tool and changing the details you want. You can even add code directly to tool scripts! PyTower is designed to be as convenient and flexible as possible for artists and map-makers, so the best way to use the program is to copy a built-in tool or a recipe you like and start from there! When you call `pytower run` it will automatically detect your script and add it to the index so it can be run at any point. Just make sure you give your script a unique `TOOL_NAME`, or leave it blank to use the file name as a default
+Making a tool script is as simple as taking copying a built-in tool and changing the details you want. You can even add code directly to tool scripts! 
+
+PyTower is designed to be as convenient and flexible as possible for artists and map-makers, so the best way to use the program is to copy a built-in tool or a recipe you like and start from there! 
+
+When you call `pytower run` it will automatically detect your script and add it to the index so it can be run at any point. Just make sure you give your script a unique `TOOL_NAME`, or leave it blank to use the file name as a default
 
 
 
