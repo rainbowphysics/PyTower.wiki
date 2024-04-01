@@ -1,0 +1,53 @@
+## General Information
+Tool scripts are located in the `tools/` folder. There are a dozen built-in tools, including `tile.py`, `set.py`, `filter.py`, and `scale.py`. To view a tool, simply open the file in a text-editor of your choice (I recommend Notepad++ or VSCode). When a script is added to `tools/`, it is automatically indexed in `tools-index.json` and added to the list of tools. When it comes time to run the tool, its `main` function is executed by the core `pytower` program.
+
+## Tool Script Anatomy
+Tool scripts have the following general anatomy:
+- Python import statements (`import ...`, `from ... import ...`) 
+- Tooling directives (`TOOL_NAME`, `AUTHOR`, `PARAMETERS`, ...)
+- The main function (`def main(...):`)
+- Prototype mocking at the bottom (`if __name__ == '__main__': tower.run(...)`)
+
+For more information about import statements in Python see: https://realpython.com/lessons/import-statement/
+
+And for more information about the tooling directives currently available, see [Wiki: Tool Script Directives](https://github.com/rainbowphysics/PyTower/wiki/Tool-Script-Directives)
+
+The main function is the most important part of the tooling script. It contains the Python code to actually be executed. It takes in the save data (as a `Suitebro` object), the active selection as a `Selection` set object, and any tool parameters (passed-through using `-@` or `--parameters`) as a dictionary (`ParameterDict`). 
+
+As a full example, here are the contents of [`center.py`](https://github.com/rainbowphysics/PyTower/blob/main/tools/center.py) (as of 0.1.0):
+```python
+# Python Imports
+from pytower import tower
+from pytower.selection import Selection
+from pytower.suitebro import Suitebro, TowerObject
+from pytower.tower import ToolParameterInfo, ParameterDict
+from pytower.util import xyz
+
+# PyTower Tool Directives
+TOOL_NAME = 'Center'
+VERSION = '1.0'
+AUTHOR = 'Physics System'
+URL = 'https://github.com/rainbowphysics/PyTower/blob/main/tools/center.py'
+INFO = '''Centers selection at the world origin'''
+PARAMETERS = {'offset': ToolParameterInfo(dtype=xyz, description='Optional offset', default=xyz(0.0, 0.0, 0.0))}
+
+# Main function
+def main(save: Suitebro, selection: Selection, params: ParameterDict):
+    offset = params.offset
+    centroid = sum([obj.position for obj in selection]) / len(selection)
+
+    for obj in selection:
+        # Move so that the centroid becomes the origin
+        obj.position -= centroid
+
+        # Add optional offset
+        obj.position += offset
+
+
+# If script is called directly: use tower.run to mock-run the tool
+if __name__ == '__main__':
+    tower.run('CondoData', main, params=['offset=0,0,300'])
+```
+
+
+
