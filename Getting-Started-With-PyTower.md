@@ -5,7 +5,7 @@ To start, ensure that PyTower is correctly installed. If the installation was a 
 
 For more info about the installation process, see [Installation Guide & Troubleshooting.](https://github.com/rainbowphysics/PyTower/wiki/Installation-Guide-&-Troubleshooting)
 
-## General usage
+## General Usage
 When using PyTower, there are the following subcommands available to you:
  - `pytower help`: General help page
  - `pytower version`: PyTower version
@@ -33,7 +33,7 @@ For any subcommand, leaving a requirement blank will bring up a help page. For e
 
 By default, the `--output` filename will be the same as the input filename but with `_output` appended to the end. To make PyTower overwrite a file instead (not recommended), input the same value for `--output` as input. For example: `pytower run center --input CondoData --output CondoData`. 
 
-### Selection modes
+### Selection Modes
 - `items` (default): Everything except property-only objects (CondoSettingsManager_2, Ultra_Dynamic_Sky_##, CondoWeather_2729, etc.)`
 - `name:<NAME>`: Selects object by name (both custom name and internal object name)
 - `customname:<NAME>`: Select objects by custom name (name assigned in game)
@@ -43,7 +43,7 @@ By default, the `--output` filename will be the same as the input filename but w
 - `all`: Everything including property-only objects
 - `none`: Nothing (can be useful for generation tools)
 
-### Tool parameter format:
+### Tool Parameter Format
  - Parameters are separated by spaces and have the format `param=value`. Currently `value` must be a consecutive string of characters with no spaces or other forms of whitespace. 
  - For example, `pytower run MyTool -@ offset=0,0,300 foo=42` passes two parameters to MyTool: `offset` with the value `xyz(0,0,300)` and `foo` with the value `42`.
  - Each tool has its own parameters. Use `tool info <TOOLNAME>` to bring up information about a tool's parameters
