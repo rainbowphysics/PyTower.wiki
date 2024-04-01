@@ -5,7 +5,7 @@ To start, ensure that PyTower is correctly installed. If the installation was a 
 
 For more info about the installation process, see [Installation Guide & Troubleshooting.](https://github.com/rainbowphysics/PyTower/wiki/Installation-Guide-&-Troubleshooting)
 
-## Usage
+## General usage
 When using PyTower, there are the following subcommands available to you:
  - `pytower help`: General help page
  - `pytower version`: PyTower version
@@ -33,7 +33,7 @@ For any subcommand, leaving a requirement blank will bring up a help page. For e
 
 By default, the `--output` filename will be the same as the input filename but with `_output` appended to the end. To make PyTower overwrite a file instead (not recommended), input the same value for `--output` as input. For example: `pytower run center --input CondoData --output CondoData`. 
 
-### Selection modes:
+### Selection modes
 - `items` (default): Everything except property-only objects (CondoSettingsManager_2, Ultra_Dynamic_Sky_##, CondoWeather_2729, etc.)`
 - `name:<NAME>`: Selects object by name (both custom name and internal object name)
 - `customname:<NAME>`: Select objects by custom name (name assigned in game)
