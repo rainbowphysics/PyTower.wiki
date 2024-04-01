@@ -9,9 +9,8 @@ Pages:
 - `TowerObject` 
 - `Selection`/`Selector`
 - Connections 
-- Tool Scripts 
-  - How to make/edit a tool script
-  - [Tool Script Directives](https://github.com/rainbowphysics/PyTower/wiki/Tool-Script-Directives)
-  - Prototyping Tool Scripts With `tower.run`
-  - Recipe: Calling tools from inside your tool
+- Tool Scripts: Getting Started
+- [Tool Scripts: Directives](https://github.com/rainbowphysics/PyTower/wiki/Tool-Script-Directives)
+- Tool Scripts: Rapid Prototyping With `tower.run`
+- Recipe: Calling tools from inside your tool
 - Advanced: Using PyTower in an external project
