@@ -3,6 +3,7 @@ Welcome to the PyTower wiki! (WIP)
 Pages:
 - [Installation Guide & Troubleshooting](https://github.com/rainbowphysics/PyTower/wiki/Installation-Guide-&-Troubleshooting)
 - [Getting Started With PyTower](https://github.com/rainbowphysics/PyTower/wiki/Getting-Started-With-PyTower)
+- [Updating PyTower](https://github.com/rainbowphysics/PyTower/wiki/Updating-PyTower)
 - Tutorial: Tile Tool
 - PyTower Workflow Pattern: Map Templating 
 - `Suitebro` 
