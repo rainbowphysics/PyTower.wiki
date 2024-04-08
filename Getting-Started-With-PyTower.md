@@ -9,9 +9,11 @@ For more info about the installation process, see [Installation Guide & Troubles
 When using PyTower, there are the following subcommands available to you:
  - `pytower help`: General help page
  - `pytower version`: PyTower version
+ - `pytower convert`: Convert between CondoData and .json
+ - `pytower scan <PATH>`: Scans path/directory for tool scripts
  - `pytower list`: List all detected tools
  - `pytower info <TOOLNAME>`: Get detailed information about `<TOOLNAME>` 
- - `pytower run <TOONAME> ...`
+ - `pytower run <TOONAME> ...`: Run tool
 
 Example usages:
  - `pytower help`
