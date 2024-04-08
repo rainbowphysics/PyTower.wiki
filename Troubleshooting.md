@@ -1,6 +1,6 @@
-### Known issues
+## Known issues
 
-#### "Tower-Win64-Shipping.exe - Entry Point Not Found"
+### "Tower-Win64-Shipping.exe - Entry Point Not Found"
 If Tower Unite attempts to load that's too large, it will crash with the shocking error message "Tower-Win64-Shipping.exe - Entry Point Not Found," followed by the description "The procedure entry point SymSetScopeFromInlineContext" could not be located in the dynamic link library C:\Windows\SYSTEM32\dbgeng.dll." This error may, for some reason, also open SteamVR. 
 
 ![dbgeng.dll error](https://i.imgur.com/cGH7I4K.png)
