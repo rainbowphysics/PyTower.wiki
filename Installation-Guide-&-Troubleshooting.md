@@ -19,7 +19,9 @@ Within Python, PyTower has a few dependencies that are automatically installed (
 6. In the root repository directory, run `pip install -e .`
 
 ## Installing From Source
-If for some reason you want to build the suitebro parser from source (as opposed to using the lib), you can use the `pip install` flag `--install-option="--src"`
+If for some reason you want to build the suitebro parser from source (as opposed to using the lib), you can use the flag `--install-option="--src"`. 
+
+Example: `pip install -e . --install-option="--src"`
 
 ## Potential Issues
 #### Suitebro parser does not install correctly
