@@ -22,7 +22,9 @@ If for some reason you want to build the suitebro parser from source (as opposed
 
 Example: `pip install -e . --install-option="--src"`
 
-Note that this requires the latest version of Rust be installed, along with Build Tools for Visual Studio (2017) and Git Bash on Windows
+Note that this requires the latest version of Rust be installed, along with Build Tools for Visual Studio (2017) and Git Bash on Windows.
+
+Once you've done this, you also have to configure PyTower to use suitebro parser source with `pytower config set from_source true`.
 
 ## Potential Issues
 #### Suitebro parser does not install correctly
