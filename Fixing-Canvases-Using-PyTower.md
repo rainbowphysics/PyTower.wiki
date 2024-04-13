@@ -30,3 +30,16 @@ As of v0.2.0, it should be as easy as it gets to install PyTower
 6. Open the map in Tower Unite as usual, and hopefully all of your canvases are now fixed!
 
 _**Happy mapping and condo building!!!**_ 💖
+
+# Troubleshooting
+## "Marked 0/### files for reupload" or "XXX is online but returned status code: ###"
+- PyTower tries to automatically determine whether or not a file is still available
+   - Sometimes this will cause PyTower to think a resource is still available when it actually isn't
+- **Solution**: Use the `--force` flag, which will force a reupload of all files: `pytower fix <FILENAME> --force`
+
+## "Error while uploading file: HTTPSConnectionPool(host='catbox.moe', port=443): Max retries exceeded [...]"
+- Catbox is the default backend PyTower tries to use for uploading images
+- In some countries Catbox is blocked, and may be blocked by default by your antivirus
+   - This is because some capacity, Catbox is an image host for 4chan. However, it doesn't seem to be funded by 4chan directly at all, instead all the money comes from a Patreon. Whatever the connection is, at least it's not being funded by AI techbros trying to scrape your data
+- **Solution**: Add an antivirus exclusion for Catbox or use a VPN.
+   - Alternatively try using the imgur backend or [making your own custom backend](https://github.com/rainbowphysics/PyTower/blob/main/pytower/image_backends/custom.py)
