@@ -23,3 +23,5 @@
 5. From here, PyTower will automatically detect broken canvases and attempt to reupload them to Catbox
    - If this process succeeds, you should see "Successfully reuploaded XXX/XXX to Catbox!"
 6. Open the map in Tower Unite as usual, and hopefully all of your canvases are now fixed!
+
+_**Happy mapping and condo building!!!**_ 💖
