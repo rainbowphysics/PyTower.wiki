@@ -2,7 +2,7 @@
 ### Verify PyTower Installation
 1. Open command line by searching for "cmd" on your computer then hitting enter
 2. Enter `pytower version` into command line
-   - If PyTower is installed correctly, then it should print out `PyTower` followed by the installed version (e.g., `PyTower 0.2.0`)
+   - If PyTower is installed correctly, then it should print out "PyTower" followed by the installed version (e.g., "PyTower 0.2.0")
 
 ### Setting Tower Unite install path in PyTower
 1. Open up your "steamapps" folder 
