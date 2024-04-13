@@ -1,10 +1,10 @@
-## Instructions
-### Verify PyTower Installation
+# Instructions
+## Verify PyTower Installation
 1. Open command line by searching for "cmd" on your computer then hitting enter
 2. Enter `pytower version` into command line
    - If PyTower is installed correctly, then it should print out "PyTower" followed by the installed version (e.g., "PyTower 0.2.0")
 
-### Setting Tower Unite install path in PyTower
+## Setting Tower Unite install path in PyTower
 1. Open up your "steamapps" folder 
    - On Windows: C:\Program Files (x86)\Steam\steamapps
    - On Linux: ~/.local/share/steamapps/
@@ -13,7 +13,7 @@
 4. In command line, enter `pytower config set tower_install_path <PATH>`
    - Alternatively, you can set the path in config.json within the PyTower install directory
 
-### Running `pytower fix`
+## Running `pytower fix`
 1. Navigate to your "Steam" folder, then to "userdata", your Steam ID3, "394690", "remote", and finally to "Condos"
    - From here, saves are organized by condo name and then by snapshot name. For example, C_SmoothDirt/CondoData is the currently active save for your Smooth Dirt condo. Meanwhile, WK_LevelEditor/cafe/CondoData would be the save for a snapshot called "cafe"
 2. Open the folder of the save you want to fix canvases for and copy the path/address.
