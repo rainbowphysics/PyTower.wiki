@@ -5,6 +5,7 @@ Pages:
 - [Getting Started With PyTower](https://github.com/rainbowphysics/PyTower/wiki/Getting-Started-With-PyTower)
 - [Updating PyTower](https://github.com/rainbowphysics/PyTower/wiki/Updating-PyTower)
 - [Backing‐up Canvases Using PyTower](https://github.com/rainbowphysics/PyTower/wiki/Backing%E2%80%90up-Canvases-Using-PyTower)
+= [Fixing Canvases Using PyTower](https://github.com/rainbowphysics/PyTower/wiki/Fixing-Canvases-Using-PyTower)
 - Tutorial: Tile Tool
 - PyTower Workflow Pattern: Map Templating 
 - `Suitebro` 
