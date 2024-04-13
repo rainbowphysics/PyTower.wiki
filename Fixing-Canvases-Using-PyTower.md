@@ -18,7 +18,7 @@
    - From here, saves are organized by condo name and then by snapshot name. For example, C_SmoothDirt/CondoData is the currently active save for your Smooth Dirt condo. Meanwhile, WK_LevelEditor/cafe/CondoData would be the save for a snapshot called "cafe"
 2. Open the folder of the save you want to fix canvases for and copy the path/address.
 3. Enter `cd <PATH>`, where `<PATH>` is the folder path/address pasted in 
-   - If this worked, you should see the folder address followed by `>`
+   - If this worked, you should see the folder address followed by a ">" character
 4. Type `pytower fix <FILENAME>` (i.e., "CondoData"), and hit enter 
 5. From here, PyTower will automatically detect broken canvases and attempt to reupload them to Catbox
    - If this process succeeds, you should see "Successfully reuploaded XXX/XXX to Catbox!"
