@@ -1,5 +1,7 @@
 ## Initial Installation
-Before anything, install PyTower using [these instructions](https://github.com/rainbowphysics/PyTower/wiki/Installation-Guide-&-Troubleshooting) (also in [README.md](https://github.com/rainbowphysics/PyTower)). As of v0.2.0, it should be as easy as it gets to install PyTower
+Before anything, install PyTower using [these instructions](https://github.com/rainbowphysics/PyTower/wiki/Installation-Guide-&-Troubleshooting) (also in [README.md](https://github.com/rainbowphysics/PyTower))
+
+As of v0.2.0, it should be as easy as it gets to install PyTower
 
 # Instructions
 ## Verify PyTower Installation
