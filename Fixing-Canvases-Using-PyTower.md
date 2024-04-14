@@ -42,4 +42,5 @@ _**Happy mapping and condo building!!!**_ 💖
 - In some countries Catbox is blocked, and may be blocked by default by your antivirus
    - This is because some capacity, Catbox is an image host for 4chan. However, it doesn't seem to be funded by 4chan directly at all, instead all the money comes from a Patreon. Whatever the connection is, at least it's not being funded by AI techbros trying to scrape your data
 - **Solution**: Add an antivirus exclusion for Catbox or use a VPN.
-   - Alternatively try using the imgur backend or [making your own custom backend](https://github.com/rainbowphysics/PyTower/blob/main/pytower/image_backends/custom.py)
+   - Alternatively try using the imgur backend with `--backend imgur` or try [making your own custom backend](https://github.com/rainbowphysics/PyTower/blob/main/pytower/image_backends/custom.py)
+- If this doesn't work then it's possible that the Catbox servers are down for maintenance: check https://status.catbox.moe/
