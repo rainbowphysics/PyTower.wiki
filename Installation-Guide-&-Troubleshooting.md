@@ -10,7 +10,7 @@ Within Python, PyTower has a few dependencies that are automatically installed (
 2. Run the installer script from command line using Python. For example, `python install-pytower-v0.2.0.py`. 
     - Alternatively, (on Windows) you can drag the install script onto python.exe or otherwise open the install script with python.exe
 
-## Recommened Installation Instructions
+## Recommended Installation Instructions
 1. (On Windows) Install [GitHub Desktop](https://desktop.github.com/) or [Git Bash](https://git-scm.com/download/win). 
 2. Clone the repository by either using the GitHub Desktop GUI or using `git clone https://github.com/rainbowphysics/PyTower.git`. 
     - If typing `git` into the command line does nothing, you may have to add git manually to your PATH environment variable (C:\Program Files\Git).
